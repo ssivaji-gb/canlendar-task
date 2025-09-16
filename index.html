@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calendar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+        body{
+            background-color: gainsboro;
+            padding: 20px;
+        }
+        .calendar-body{
+            margin: auto;
+            padding: 30px;
+            width: 70%;
+            height: 500px;
+            border: 2px solid wheat;
+            border-radius: 15px;
+            background-color: rgba(0, 0, 0, 0.315);
+        }
+        h1{
+            text-align: center;
+            color: aliceblue;
+            padding: 10px;
+        }
+        form{
+            margin: auto;
+            padding: 20px;
+    width: 50%;
+    height: 70%;
+    border: 2px solid whitesmoke;
+    border-radius: 15px;
+    background-color: rgb(100, 100, 1);
+        }
+        .content{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 20px;
+           
+        }
+        label,input{
+            padding: 10px;
+            background-color: bisque;
+            color: rgb(143, 7, 7);
+            border: none;
+            border-radius: 5px;
+        }
+        input:hover{
+            background-color: cadetblue;
+        }
+
+
+       
+    </style>
+</head>
+
+<body>
+    <div class="calendar-body">
+        <h1 >Calendar</h1>
+        <form>
+            <div class="content">
+            <label for="Birthday">Birthday</label>
+            <input type="date">
+</div>
+        </form>
+    </div>
+</body>
+
+</html>
